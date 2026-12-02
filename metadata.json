@@ -1,0 +1,6 @@
+{
+  "name": "แผนที่โรงเรียนสารคามพิทยาคม 3 มิติ",
+  "description": "เว็บแอปพลิเคชันแผนที่โรงเรียนสารคามพิทยาคม 3 มิติแบบโต้ตอบได้ สไตล์ Low-Poly สีสันสดใส พร้อมป้ายชื่ออาคารภาษาไทยและโหมดกลางวัน/กลางคืน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
